@@ -48,7 +48,12 @@
           "/usr/share/icons/hicolor/256x256/apps/nh-reader-new-year.png": "icons/holiday/hicolor/256x256/apps/nh-reader-new-year.png",
           "/usr/share/icons/hicolor/512x512/apps/nh-reader-christmas.png": "icons/holiday/hicolor/512x512/apps/nh-reader-christmas.png",
           "/usr/share/icons/hicolor/512x512/apps/nh-reader-new-year.png": "icons/holiday/hicolor/512x512/apps/nh-reader-new-year.png"
-        }
+        },
+        "recommends": [
+          "gstreamer1.0-libav",
+          "gstreamer1.0-plugins-bad",
+          "gstreamer1.0-plugins-ugly"
+        ]
       },
       "rpm": {
         "desktopTemplate": "linux/R34GPlayer.desktop",
@@ -66,7 +71,12 @@
           "/usr/share/icons/hicolor/256x256/apps/nh-reader-new-year.png": "icons/holiday/hicolor/256x256/apps/nh-reader-new-year.png",
           "/usr/share/icons/hicolor/512x512/apps/nh-reader-christmas.png": "icons/holiday/hicolor/512x512/apps/nh-reader-christmas.png",
           "/usr/share/icons/hicolor/512x512/apps/nh-reader-new-year.png": "icons/holiday/hicolor/512x512/apps/nh-reader-new-year.png"
-        }
+        },
+        "recommends": [
+          "gstreamer1-plugin-libav",
+          "gstreamer1-plugins-bad-freeworld",
+          "gstreamer1-plugins-ugly"
+        ]
       },
       "appimage": {
         "files": {
@@ -83,7 +93,8 @@
           "/usr/share/icons/hicolor/256x256/apps/nh-reader-new-year.png": "icons/holiday/hicolor/256x256/apps/nh-reader-new-year.png",
           "/usr/share/icons/hicolor/512x512/apps/nh-reader-christmas.png": "icons/holiday/hicolor/512x512/apps/nh-reader-christmas.png",
           "/usr/share/icons/hicolor/512x512/apps/nh-reader-new-year.png": "icons/holiday/hicolor/512x512/apps/nh-reader-new-year.png"
-        }
+        },
+        "bundleMediaFramework": true
       }
     },
     "copyright": "Copyright \u00a9 HELIX Origin",
