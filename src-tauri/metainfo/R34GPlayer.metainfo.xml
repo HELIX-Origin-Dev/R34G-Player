@@ -19,6 +19,7 @@
   <categories>
     <category>Network</category>
     <category>AudioVideo</category>
+    <category>Video</category>
   </categories>
   <icon type="stock">r34g-player</icon>
   <launchable type="desktop-id">R34GPlayer.desktop</launchable>
