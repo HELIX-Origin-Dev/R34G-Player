@@ -60,7 +60,10 @@
           "url": "https://rule34gen.com/**"
         },
         {
-          "url": "https://www.rule34gen.com/**"
+          "url": "https://*.rule34gen.com/**"
+        },
+        {
+          "url": "https://*.boomio-cdn.com/**"
         }
       ]
     },

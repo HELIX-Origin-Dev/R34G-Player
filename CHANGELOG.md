@@ -5,3 +5,16 @@ All notable changes to **R34G Player** will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [0.1.0] - 2026-12-25
+
+### Added
+
+- Native Tauri v2 desktop and mobile client for `rule34gen.com` backed by a dedicated Rust SQLite worker thread (`taurifier-store.db`) and in-memory TTL API cache.
+- System-derived device theme honoring OS dark/light mode and accent color across Windows, macOS, Android, iOS, and Linux desktops (XDG Portal, KDE, GNOME, XFCE, Cinnamon, MATE, and GTK settings).
+- Consolidated 5-page dock (**Dashboard**, **Discover** with Discover/Catalog/Directory sub-tabs, **Library**, **Downloads**, **Settings**) with bottom-bar Back and dynamic portaled Pagination.
+- Purpose-built video Dashboard: auto-cycling Popular spotlight hero, 5-card status bar, Continue Watching carousel, edge-aligned Favourites wall beside stacked Downloads and Up Next Queue panels, and a dynamic Latest rail.
+- Enhanced HTML5 video player with quality switching, speed controls, frame stepping, A–B loop, theater/PiP/fullscreen, Watch Queue autoplay, and a unified `+ Add to` menu.
+- Username/password account authentication at the top of Settings, non-toggleable signed-out thumbnail blur with click-to-login redirect, and tombstone-safe two-way favourites and filter sync.
+- Full `rule34gen.com` KVS parser support including live content groups (`Straight`, `Gay`, `Futa`, `Music`), taxonomy autocomplete, and numeric tag listings.
+- Stamped branding kit, documentation portal, and seasonal holiday icon sets (Halloween, Christmas, New Year) across all platforms.

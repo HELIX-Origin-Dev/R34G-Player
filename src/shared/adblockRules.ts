@@ -26,12 +26,12 @@ export const MEDIA_CDN_HOSTS: readonly string[] = ['rule34gen.com', 'boomio-cdn.
 export const AD_BLOCK_DOMAINS: readonly string[] = [
   // Observed on rule34gen.com
   'smartfloralab.com',
+  'happyleafmotion.com',
   'ku34bh9la09.com',
   'sadbaguette.com',
   'trialhd.com',
   'jads.co',
   'guidepaparazzisurface.com',
-  'rule34gen.com',
   'googletagmanager.com',
   'google-analytics.com',
   // Common adult popunder & VAST ad networks

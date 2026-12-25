@@ -33,13 +33,12 @@ const EMPTY: BrowseFilterValues = {
   postDateFrom: '', postDateTo: '', durationFrom: '', durationTo: '',
 };
 
-/** Site list `data-groups` (2026-12-16): flag1 group ids by label key. */
+/** Site list `data-groups` (verified live on rule34gen.com, 2026-12-25): flag1 group ids by label key. */
 const GROUPS: Array<{ id: string; labelKey: MessageKey }> = [
-  { id: '2109', labelKey: 'browse-groupStraight' },
-  { id: '192', labelKey: 'browse-groupGay' },
-  { id: '15', labelKey: 'browse-groupFuta' },
-  { id: '4747', labelKey: 'browse-groupMusic' },
-  { id: '1821', labelKey: 'browse-groupIwara' },
+  { id: '6', labelKey: 'browse-groupStraight' },
+  { id: '3', labelKey: 'browse-groupGay' },
+  { id: '2', labelKey: 'browse-groupFuta' },
+  { id: '5', labelKey: 'browse-groupMusic' },
 ];
 
 const DATE_PRESETS: Array<{ code: string; labelKey: MessageKey }> = [

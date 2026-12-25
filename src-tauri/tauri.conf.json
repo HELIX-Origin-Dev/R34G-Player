@@ -36,18 +36,24 @@
         "desktopTemplate": "linux/R34GPlayer.desktop",
         "files": {
           "/usr/share/metainfo/R34GPlayer.metainfo.xml": "metainfo/R34GPlayer.metainfo.xml",
-          "/usr/share/icons/hicolor/32x32/apps/nh-reader-christmas.png": "icons/holiday/hicolor/32x32/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/32x32/apps/nh-reader-new-year.png": "icons/holiday/hicolor/32x32/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/48x48/apps/nh-reader-christmas.png": "icons/holiday/hicolor/48x48/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/48x48/apps/nh-reader-new-year.png": "icons/holiday/hicolor/48x48/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/64x64/apps/nh-reader-christmas.png": "icons/holiday/hicolor/64x64/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/64x64/apps/nh-reader-new-year.png": "icons/holiday/hicolor/64x64/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/128x128/apps/nh-reader-christmas.png": "icons/holiday/hicolor/128x128/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/128x128/apps/nh-reader-new-year.png": "icons/holiday/hicolor/128x128/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/256x256/apps/nh-reader-christmas.png": "icons/holiday/hicolor/256x256/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/256x256/apps/nh-reader-new-year.png": "icons/holiday/hicolor/256x256/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/512x512/apps/nh-reader-christmas.png": "icons/holiday/hicolor/512x512/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/512x512/apps/nh-reader-new-year.png": "icons/holiday/hicolor/512x512/apps/nh-reader-new-year.png"
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-christmas.png": "icons/holiday/hicolor/32x32/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-new-year.png": "icons/holiday/hicolor/32x32/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-halloween.png": "icons/holiday/hicolor/32x32/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-christmas.png": "icons/holiday/hicolor/48x48/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-new-year.png": "icons/holiday/hicolor/48x48/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-halloween.png": "icons/holiday/hicolor/48x48/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-christmas.png": "icons/holiday/hicolor/64x64/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-new-year.png": "icons/holiday/hicolor/64x64/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-halloween.png": "icons/holiday/hicolor/64x64/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-christmas.png": "icons/holiday/hicolor/128x128/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-new-year.png": "icons/holiday/hicolor/128x128/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-halloween.png": "icons/holiday/hicolor/128x128/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-christmas.png": "icons/holiday/hicolor/256x256/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-new-year.png": "icons/holiday/hicolor/256x256/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-halloween.png": "icons/holiday/hicolor/256x256/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-christmas.png": "icons/holiday/hicolor/512x512/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-new-year.png": "icons/holiday/hicolor/512x512/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-halloween.png": "icons/holiday/hicolor/512x512/apps/r34g-player-halloween.png"
         },
         "recommends": [
           "gstreamer1.0-libav",
@@ -59,18 +65,24 @@
         "desktopTemplate": "linux/R34GPlayer.desktop",
         "files": {
           "/usr/share/metainfo/R34GPlayer.metainfo.xml": "metainfo/R34GPlayer.metainfo.xml",
-          "/usr/share/icons/hicolor/32x32/apps/nh-reader-christmas.png": "icons/holiday/hicolor/32x32/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/32x32/apps/nh-reader-new-year.png": "icons/holiday/hicolor/32x32/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/48x48/apps/nh-reader-christmas.png": "icons/holiday/hicolor/48x48/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/48x48/apps/nh-reader-new-year.png": "icons/holiday/hicolor/48x48/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/64x64/apps/nh-reader-christmas.png": "icons/holiday/hicolor/64x64/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/64x64/apps/nh-reader-new-year.png": "icons/holiday/hicolor/64x64/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/128x128/apps/nh-reader-christmas.png": "icons/holiday/hicolor/128x128/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/128x128/apps/nh-reader-new-year.png": "icons/holiday/hicolor/128x128/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/256x256/apps/nh-reader-christmas.png": "icons/holiday/hicolor/256x256/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/256x256/apps/nh-reader-new-year.png": "icons/holiday/hicolor/256x256/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/512x512/apps/nh-reader-christmas.png": "icons/holiday/hicolor/512x512/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/512x512/apps/nh-reader-new-year.png": "icons/holiday/hicolor/512x512/apps/nh-reader-new-year.png"
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-christmas.png": "icons/holiday/hicolor/32x32/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-new-year.png": "icons/holiday/hicolor/32x32/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-halloween.png": "icons/holiday/hicolor/32x32/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-christmas.png": "icons/holiday/hicolor/48x48/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-new-year.png": "icons/holiday/hicolor/48x48/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-halloween.png": "icons/holiday/hicolor/48x48/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-christmas.png": "icons/holiday/hicolor/64x64/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-new-year.png": "icons/holiday/hicolor/64x64/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-halloween.png": "icons/holiday/hicolor/64x64/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-christmas.png": "icons/holiday/hicolor/128x128/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-new-year.png": "icons/holiday/hicolor/128x128/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-halloween.png": "icons/holiday/hicolor/128x128/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-christmas.png": "icons/holiday/hicolor/256x256/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-new-year.png": "icons/holiday/hicolor/256x256/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-halloween.png": "icons/holiday/hicolor/256x256/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-christmas.png": "icons/holiday/hicolor/512x512/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-new-year.png": "icons/holiday/hicolor/512x512/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-halloween.png": "icons/holiday/hicolor/512x512/apps/r34g-player-halloween.png"
         },
         "recommends": [
           "gstreamer1-plugin-libav",
@@ -81,24 +93,30 @@
       "appimage": {
         "files": {
           "/usr/share/metainfo/R34GPlayer.metainfo.xml": "metainfo/R34GPlayer.metainfo.xml",
-          "/usr/share/icons/hicolor/32x32/apps/nh-reader-christmas.png": "icons/holiday/hicolor/32x32/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/32x32/apps/nh-reader-new-year.png": "icons/holiday/hicolor/32x32/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/48x48/apps/nh-reader-christmas.png": "icons/holiday/hicolor/48x48/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/48x48/apps/nh-reader-new-year.png": "icons/holiday/hicolor/48x48/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/64x64/apps/nh-reader-christmas.png": "icons/holiday/hicolor/64x64/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/64x64/apps/nh-reader-new-year.png": "icons/holiday/hicolor/64x64/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/128x128/apps/nh-reader-christmas.png": "icons/holiday/hicolor/128x128/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/128x128/apps/nh-reader-new-year.png": "icons/holiday/hicolor/128x128/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/256x256/apps/nh-reader-christmas.png": "icons/holiday/hicolor/256x256/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/256x256/apps/nh-reader-new-year.png": "icons/holiday/hicolor/256x256/apps/nh-reader-new-year.png",
-          "/usr/share/icons/hicolor/512x512/apps/nh-reader-christmas.png": "icons/holiday/hicolor/512x512/apps/nh-reader-christmas.png",
-          "/usr/share/icons/hicolor/512x512/apps/nh-reader-new-year.png": "icons/holiday/hicolor/512x512/apps/nh-reader-new-year.png"
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-christmas.png": "icons/holiday/hicolor/32x32/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-new-year.png": "icons/holiday/hicolor/32x32/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/32x32/apps/r34g-player-halloween.png": "icons/holiday/hicolor/32x32/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-christmas.png": "icons/holiday/hicolor/48x48/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-new-year.png": "icons/holiday/hicolor/48x48/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/48x48/apps/r34g-player-halloween.png": "icons/holiday/hicolor/48x48/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-christmas.png": "icons/holiday/hicolor/64x64/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-new-year.png": "icons/holiday/hicolor/64x64/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/64x64/apps/r34g-player-halloween.png": "icons/holiday/hicolor/64x64/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-christmas.png": "icons/holiday/hicolor/128x128/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-new-year.png": "icons/holiday/hicolor/128x128/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/128x128/apps/r34g-player-halloween.png": "icons/holiday/hicolor/128x128/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-christmas.png": "icons/holiday/hicolor/256x256/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-new-year.png": "icons/holiday/hicolor/256x256/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/256x256/apps/r34g-player-halloween.png": "icons/holiday/hicolor/256x256/apps/r34g-player-halloween.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-christmas.png": "icons/holiday/hicolor/512x512/apps/r34g-player-christmas.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-new-year.png": "icons/holiday/hicolor/512x512/apps/r34g-player-new-year.png",
+          "/usr/share/icons/hicolor/512x512/apps/r34g-player-halloween.png": "icons/holiday/hicolor/512x512/apps/r34g-player-halloween.png"
         },
         "bundleMediaFramework": true
       }
     },
     "copyright": "Copyright \u00a9 HELIX Origin",
-    "shortDescription": "rule34video browser, downloader and offline player",
+    "shortDescription": "rule34gen browser, downloader and offline player",
     "longDescription": "R34G Player is a native desktop and mobile client for rule34gen.com: browse and search videos, manage favourites and downloads, and watch offline with an enhanced player.",
     "active": true,
     "targets": "all",
@@ -114,6 +132,7 @@
     "resources": [
       "icons/holiday/christmas.ico",
       "icons/holiday/new-year.ico",
+      "icons/holiday/halloween.ico",
       "icons/holiday/holiday-icons.ps1",
       "icons/holiday/icns",
       "icons/holiday/ico",
@@ -136,5 +155,12 @@
       "signingIdentity": "-"
     }
   },
-  "plugins": {}
+  "plugins": {
+    "updater": {
+      "endpoints": [
+        "https://github.com/HELIX-Origin-Dev/R34G-Player/releases/latest/download/latest.json"
+      ],
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDI3OENEQzhGNEY2M0ZFQTkKUldTcC9tTlBqOXlNSjYwSzhSR0F6TjArQU8wcGh2TVBmdVlCejkyWmswZHgxZjl2M3BvemQxZEwK"
+    }
+  }
 }
