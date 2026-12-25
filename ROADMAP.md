@@ -6,7 +6,7 @@ Native cross-platform client for `rule34gen.com`, built on Tauri v2 (Rust backen
 
 | Area | Current State | Notes |
 | --- | --- | --- |
-| Release Status | `v0.1.0-rc.2` (building) | Initial multi-platform RC across Windows, Linux, macOS, Android, and iOS |
+| Release Status | `v0.1.0-rc.3` (preparing) | Multi-platform RC with restored `Ri` holiday icons and Linux Internet+Multimedia categories |
 | Runtime & Persistence | ✅ Live | Tauri v2 + dedicated Rust `CacheWorker` SQLite thread (`taurifier-store.db`) |
 | Site Integration | ✅ Live | Live-verified KVS catalog/detail/taxonomy parser, `flag1` groups, suggest API, direct auth |
 | Theme & UI | ✅ Live | Cross-OS device theme (incl. multi-DE Linux), 5-page dock, gapless Settings masonry |
@@ -40,12 +40,12 @@ flowchart LR
 
 | Milestone | Status | Scope |
 | --- | --- | --- |
-| Initial `v0.1.0` Release | In Flight | Finish `v0.1.0-rc.2` across all 5 OSes and promote to stable `v0.1.0` |
+| Initial `v0.1.0` Release | Preparing | Finish `v0.1.0-rc.3` across all 5 OSes and promote to stable `v0.1.0` |
 | Custom Local Collections | Planned | Extend `+ Add to` with user-created playlists/collections |
 | Follows & Notifications | Planned | Follow uploaders/models with background checks and in-app bell popout |
 | LAN / QR Send-To-Device | Planned | Optional tokenized local-network transfer for downloaded videos |
 
 - **Release & Core Growth:**
-  - Complete `v0.1.0-rc.2` builds across Windows (`x64`/`arm64`), Linux (`x64`/`arm64`), macOS (`x64`/`arm64`), Android, and iOS, then promote to stable `v0.1.0`.
+  - Complete `v0.1.0-rc.3` builds across Windows (`x64`/`arm64`), Linux (`x64`/`arm64`), macOS (`x64`/`arm64`), Android, and iOS, then promote to stable `v0.1.0`.
   - Add user-defined local collections alongside Favourites and Watch Queue inside the unified `+ Add to` menu.
   - Add Follows with background update checks and an in-app notifications popout, plus optional LAN/QR device hand-off for offline videos.

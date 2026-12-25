@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [0.1.0] - 2026-12-25
 
+### Fixed
+
+- **R34G holiday icons:** restored the cyan/white `Ri` Christmas and New Year holiday icons (`src-tauri/icons/holiday/{christmas,new-year}.png`) in place of the accidentally copied R34V assets.
+- **Linux desktop menu categories:** updated the `.desktop` template, AppStream metainfo, and fallback desktop entry to declare `Categories=Network;AudioVideo;Video;` so R34G Player appears under both **Internet** and **Multimedia** instead of Lost & Found on FreeDesktop/KDE menus.
+
 ### Added
 
 - Native Tauri v2 desktop and mobile client for `rule34gen.com` backed by a dedicated Rust SQLite worker thread (`taurifier-store.db`) and in-memory TTL API cache.
