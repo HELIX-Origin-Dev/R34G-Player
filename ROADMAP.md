@@ -1,21 +1,51 @@
-# R34G Player — Roadmap
+# 🗺️ R34G Player — Project Roadmap
 
-R34G Player is a native cross-platform client for `rule34gen.com`, built on Tauri v2 (Rust backend + native platform webviews) and React + TypeScript.
+Native cross-platform client for `rule34gen.com`, built on Tauri v2 (Rust backend + native platform webviews) and React + TypeScript.
 
-## Current State (`0.1.0`)
+## 📊 Status At A Glance
 
-| Area | Status |
-| --- | --- |
-| **Core Tauri v2 runtime & SQLite worker** | ✅ Complete — dedicated Rust `CacheWorker` background thread (`taurifier-store.db`), native webview security, capability-scoped HTTP/FS/updater/notification plugins |
-| **Site integration (`rule34gen.com`)** | ✅ Complete — live-verified KVS catalog/detail/taxonomy parser, `flag1` content groups (`Straight`, `Gay`, `Futa`, `Music`), autocomplete suggest endpoints, and direct account auth |
-| **UI & Device Theme** | ✅ Complete — system-derived palette and accent across Windows, macOS, Linux (KDE/GNOME/XFCE/Cinnamon/MATE/Wayland/X11), Android, and iOS; consolidated 5-page dock; bottom-bar Back + Pagination; purpose-built video Dashboard; gapless Settings masonry with Account first |
-| **Auth, Privacy & Two-Way Sync** | ✅ Complete — username/password sign-in, non-toggleable signed-out thumbnail blur + click-to-login gate, launch PIN, boss key, unified `+ Add to` menu, and removal-tombstone two-way sync |
-| **Offline Downloads & Playback** | ✅ Complete — streamed MP4 downloader with pause/resume/retry, offline asset-protocol playback, resume-at-timestamp history, and Up Next queue |
-| **Branding, Holiday Icons & Portal** | ✅ Complete — stamped branding kit, Halloween/Christmas/New Year icon sets across all 5 platforms, portal docs, and CI/release workflows |
+| Area | Current State | Notes |
+| --- | --- | --- |
+| Release Status | `v0.1.0-rc.2` (building) | Initial multi-platform RC across Windows, Linux, macOS, Android, and iOS |
+| Runtime & Persistence | ✅ Live | Tauri v2 + dedicated Rust `CacheWorker` SQLite thread (`taurifier-store.db`) |
+| Site Integration | ✅ Live | Live-verified KVS catalog/detail/taxonomy parser, `flag1` groups, suggest API, direct auth |
+| Theme & UI | ✅ Live | Cross-OS device theme (incl. multi-DE Linux), 5-page dock, gapless Settings masonry |
+| Privacy & Sync | ✅ Live | Non-toggleable signed-out blur + click-to-login, `+ Add to` menu, removal-tombstone sync |
+| Downloads & Icons | ✅ Live | Streamed MP4 downloads, offline playback, Up Next queue, holiday icon sets, portal docs |
 
-## Next Milestones
+## 🧱 Application Architecture
 
-- [ ] **Initial `v0.1.0` multi-platform release** — verify full CI matrix (Windows x64/arm64, Linux x64/arm64, macOS x64/arm64, Android, iOS), publish `v0.1.0-rc.1`, and promote to `v0.1.0`.
-- [ ] **Custom local collections** — extend the unified `+ Add to` menu with user-created playlists/collections alongside Favourites and Watch Queue.
-- [ ] **Follows & background update notifications** — follow uploaders/models with background checks and an in-app notifications popout.
-- [ ] **LAN / QR send-to-device** — optional tokenized local-network file hand-off for downloaded videos.
+```mermaid
+flowchart LR
+  UI["React Client (Dashboard / Browse / Watch / Library / Settings)"] --> Bridge["Tauri Bridge"]
+  Bridge --> Worker["Rust CacheWorker & SQLite Store"]
+  Bridge --> KVS["rule34gen.com KVS Parser & Auth"]
+  Bridge --> DL["Streamed MP4 Downloader"]
+  DL --> Play["Offline Asset-Protocol Playback & Queue"]
+```
+
+## ✅ Current State
+
+- **Core Runtime & Site Integration:**
+  - Dedicated Rust `CacheWorker` background thread managing `taurifier-store.db` with capability-scoped HTTP, FS, updater, and notification plugins.
+  - Live-verified KVS catalog, detail, taxonomy, autocomplete suggest endpoints, `flag1` content groups (`Straight`, `Gay`, `Futa`, `Music`), and direct username/password auth.
+- **UI, Device Theme & Privacy:**
+  - System-derived palette and accent across Windows, macOS, Linux (KDE/GNOME/XFCE/Cinnamon/MATE/Wayland/X11), Android, and iOS.
+  - Purpose-built video Dashboard, consolidated 5-page dock with bottom-bar Back + Pagination, gapless Settings masonry with Account first, launch PIN, boss key, and non-toggleable signed-out blur redirecting clicks to login.
+- **Sync, Downloads & Automation:**
+  - Unified `+ Add to` menu and removal-tombstone two-way sync so removed synced items never resurrect on resync.
+  - Streamed MP4 downloader with pause/resume/retry, offline playback, resume-at-timestamp history, Up Next queue, holiday icon sets, portal docs, and hourly staggered `pre-release.yml` (`:17`) + `release.yml` (`:47`) with bounded `SHA256SUMS.txt` retry loops.
+
+## 🚀 Planned Milestones & Features
+
+| Milestone | Status | Scope |
+| --- | --- | --- |
+| Initial `v0.1.0` Release | In Flight | Finish `v0.1.0-rc.2` across all 5 OSes and promote to stable `v0.1.0` |
+| Custom Local Collections | Planned | Extend `+ Add to` with user-created playlists/collections |
+| Follows & Notifications | Planned | Follow uploaders/models with background checks and in-app bell popout |
+| LAN / QR Send-To-Device | Planned | Optional tokenized local-network transfer for downloaded videos |
+
+- **Release & Core Growth:**
+  - Complete `v0.1.0-rc.2` builds across Windows (`x64`/`arm64`), Linux (`x64`/`arm64`), macOS (`x64`/`arm64`), Android, and iOS, then promote to stable `v0.1.0`.
+  - Add user-defined local collections alongside Favourites and Watch Queue inside the unified `+ Add to` menu.
+  - Add Follows with background update checks and an in-app notifications popout, plus optional LAN/QR device hand-off for offline videos.
