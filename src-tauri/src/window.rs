@@ -380,7 +380,7 @@ pub fn create_main_window<R: tauri::Runtime>(
             .maximized(options.maximize)
             .fullscreen(options.full_screen)
             .always_on_top(options.always_on_top)
-            .decorations(!options.hide_window_frame);
+            .decorations(false);
     }
 
     let window = builder.build()?;

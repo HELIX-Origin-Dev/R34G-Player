@@ -23,7 +23,6 @@ import { routeKey, type Route } from './app/route';
 import { restoreScrollPosition, saveScrollPosition } from './app/scrollMemory';
 import { useIsMobile } from './app/useIsMobile';
 import { useRoute } from './app/useRoute';
-import { BackButton } from './components/BackButton';
 import BossScreen from './components/BossScreen';
 import ErrorBoundary from './components/ErrorBoundary';
 import PinLock from './components/PinLock';
@@ -229,8 +228,7 @@ function Shell() {
   const activeKind = dockActiveKind(route);
   const showDiscoverSubnav =
     route.kind === 'discover' || route.kind === 'catalog' || route.kind === 'taxonomies';
-  // Native OS window frame owns title & controls on desktop; render app bar on mobile only.
-  const showAppBar = info?.platform === 'android' || info?.platform === 'ios';
+  const customControls = !isMobile && info?.platform !== 'android' && info?.platform !== 'ios';
 
   function openVideo(videoId: number, url?: string): void {
     if (offlineIds.has(videoId) && settings?.offlinePlaybackMode === 'system') {
@@ -255,6 +253,8 @@ function Shell() {
     if (signedIn !== false || route.kind === 'settings') return;
     const target = event.target as HTMLElement;
     if (target.closest('[data-testid="dock-settings"]')) return;
+    if (target.closest('[data-testid="window-controls"]')) return;
+    if (target.closest('[data-testid="titlebar-back"]')) return;
     event.preventDefault();
     event.stopPropagation();
     navigate({ kind: 'settings', section: 'account' });
@@ -266,31 +266,61 @@ function Shell() {
       data-signed-out={signedIn === false ? 'true' : undefined}
       onClickCapture={handleSignedOutClickCapture}
     >
-      {showAppBar ? (
-        <header className={styles.topbar}>
-          <div className={styles.topLeft}>
+      <header className={styles.topbar}>
+        {customControls ? (
+          <div className={styles.titlebarDrag} data-tauri-drag-region="true" aria-hidden="true" />
+        ) : null}
+        <div className={styles.topLeft}>
+          <button
+            type="button"
+            className={styles.chromeButton}
+            data-testid="titlebar-back"
+            aria-label={t('shell-back')}
+            title={t('shell-back')}
+            disabled={!canBack}
+            onClick={back}
+          >
+            <ArrowLeft size={16} aria-hidden="true" />
+          </button>
+          <button
+            type="button"
+            className={styles.brand}
+            onClick={() => navigate({ kind: 'dashboard' })}
+            aria-label={t('shell-home')}
+          >
+            <img src={appIconUrl} alt="" className={styles.brandMark} aria-hidden="true" />
+            <span className={styles.brandName}>{info?.name ?? t('shell-brand')}</span>
+          </button>
+        </div>
+        {customControls ? (
+          <div className={styles.captionControls} data-testid="window-controls">
             <button
               type="button"
-              className={styles.brand}
-              onClick={() => navigate({ kind: 'dashboard' })}
-              aria-label={t('shell-home')}
+              className={styles.captionButton}
+              aria-label="Minimize"
+              onClick={() => void getCurrentWindow().minimize()}
             >
-              <img src={appIconUrl} alt="" className={styles.brandMark} aria-hidden="true" />
-              <span className={styles.brandName}>{info?.name ?? t('shell-brand')}</span>
+              ─
             </button>
             <button
               type="button"
-              className={styles.chromeButton}
-              aria-label={t('shell-back')}
-              title={t('shell-back')}
-              disabled={!canBack}
-              onClick={back}
+              className={styles.captionButton}
+              aria-label="Maximize"
+              onClick={() => void getCurrentWindow().toggleMaximize()}
             >
-              <ArrowLeft size={16} aria-hidden="true" />
+              ☐
+            </button>
+            <button
+              type="button"
+              className={styles.captionButton}
+              aria-label="Close"
+              onClick={() => void getCurrentWindow().close()}
+            >
+              ✕
             </button>
           </div>
-        </header>
-      ) : null}
+        ) : null}
+      </header>
 
       {showDiscoverSubnav ? (
         <div className={styles.discoverSubnav} role="tablist" aria-label={t('shell-nav-discover')}>
@@ -373,13 +403,9 @@ function Shell() {
         {route.kind === 'settings' && <SettingsPage section={route.section} />}
       </main>
 
-      {/* Bottom bar: back button left · 5-pane dock centered · pagination slot right */}
+      {/* Bottom bar: 5-pane dock centered · pagination slot right */}
       <div className={styles.footerBar}>
-        {!isMobile ? (
-          <div className={styles.dockBack}>
-            <BackButton canBack={canBack} onBack={back} />
-          </div>
-        ) : null}
+        <div className={styles.dockBack} aria-hidden="true" />
         <nav
           className={isMobile ? `${styles.dock} ${styles.mobileDock}` : styles.dock}
           aria-label={t('shell-primaryNav')}

@@ -13,7 +13,11 @@ export function useRoute(initial: Route = { kind: 'dashboard' }) {
 
   const navigate = useCallback((next: Route) => {
     setStack((prev) => {
-      if (routeKey(prev[prev.length - 1]) === routeKey(next)) return prev;
+      const nextKey = routeKey(next);
+      if (routeKey(prev[prev.length - 1]) === nextKey) return prev;
+      if (prev.length > 1 && routeKey(prev[prev.length - 2]) === nextKey) {
+        return prev.slice(0, -1);
+      }
       return [...prev, next];
     });
   }, []);

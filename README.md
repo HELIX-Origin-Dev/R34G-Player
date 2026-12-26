@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/branding/banners/readme-banner-1280x320-dark.stamped.png" />
-    <source media="(prefers-color-scheme: light)" srcset=".github/branding/banners/readme-banner-1280x320-light.stamped.png" />
-    <img alt="R34G Player Banner" src=".github/branding/banners/readme-banner-1280x320-dark.stamped.png" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HELIX-Origin-Dev/R34G-Player/main/.github/branding/banners/readme-banner-1280x320-dark.stamped.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HELIX-Origin-Dev/R34G-Player/main/.github/branding/banners/readme-banner-1280x320-light.stamped.png" />
+    <img alt="R34G Player Banner" src="https://raw.githubusercontent.com/HELIX-Origin-Dev/R34G-Player/main/.github/branding/banners/readme-banner-1280x320-dark.stamped.png" width="100%" />
   </picture>
 </p>
 

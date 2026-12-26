@@ -665,7 +665,7 @@ const bridge: DesktopBridge = {
         chrome,
         node: '',
         platform: platformId(),
-        windowControls: 'native',
+        windowControls: 'custom',
         isPackaged: false,
       };
     },
