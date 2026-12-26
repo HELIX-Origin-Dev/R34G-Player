@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Fixed
 
+- **Linux holiday-shadow auto-removal & multi-distro categories:** added `src-tauri/linux/postinst.sh` (wired to deb/rpm `postInstallScript`), `--clear-holiday-icon`, and `$XDG_DATA_DIRS` system-entry refresh with symlink safety and atomic writes so stale user-shadow `.desktop` files are cleared automatically across Linux distros and flavors.
 - **R34G holiday icons:** restored the cyan/white `Ri` Christmas and New Year holiday icons (`src-tauri/icons/holiday/{christmas,new-year}.png`) in place of the accidentally copied R34V assets.
 - **Linux desktop menu categories:** updated the `.desktop` template, AppStream metainfo, and fallback desktop entry to declare `Categories=Network;AudioVideo;Video;` so R34G Player appears under both **Internet** and **Multimedia** instead of Lost & Found on FreeDesktop/KDE menus.
 
