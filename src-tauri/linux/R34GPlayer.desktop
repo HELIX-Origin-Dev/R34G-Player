@@ -7,7 +7,7 @@ Exec={{exec}}{{exec_arg}}
 Keywords=rule34gen;video;player;download;streaming;
 StartupWMClass=R34GPlayer
 Icon={{icon}}
-Name={{name}}
+Name=R34G Player
 Terminal=false
 Type=Application
 {{#if mime_type}}
