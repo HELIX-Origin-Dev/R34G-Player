@@ -1,6 +1,6 @@
 [package]
 name = "r34g-player"
-version = "0.1.0"
+version = "0.1.1"
 description = "R34G Player — rule34gen desktop & mobile player (Tauri v2 + React)"
 authors = ["HELIX Origin"]
 license = "MIT"
